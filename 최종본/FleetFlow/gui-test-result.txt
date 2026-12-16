@@ -1,0 +1,2 @@
+Idle title stability and async GUI inbound/outbound, pause, speed and inventory tests passed.
+render_samples=1377 p95_ms=3.7931 max_ms=155.029

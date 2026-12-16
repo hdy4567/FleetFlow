@@ -1,0 +1,1 @@
+All legacy and live obstacle tests passed.

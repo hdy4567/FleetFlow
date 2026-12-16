@@ -1,0 +1,14 @@
+.vs/
+x64/
+Debug/
+Release/
+build/
+backup_*/
+*.user
+*.suo
+*.obj
+*.pdb
+*.ilk
+*.tlog/
+preview.png
+test-error.txt
